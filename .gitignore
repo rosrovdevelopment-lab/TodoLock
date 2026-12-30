@@ -1,0 +1,8 @@
+*.xcodeproj
+build/
+Payload/
+*.ipa
+.DS_Store
+TodoLockApp/TodoLock.entitlements
+TodoLockWidget/TodoLockWidget.entitlements
+TodoLockWidget/Info.plist
